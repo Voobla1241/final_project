@@ -1,0 +1,1029 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff;
+}
+
+/* ----------------------------------------------------------------------- */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    height: 103px;
+
+
+}
+
+.header__fixed {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #FFFFFF;
+    animation: header;
+    animation-duration: 0.2s;
+    z-index: 110;
+}
+
+@keyframes header {
+    0% {
+        opacity: 0;
+        top: -100px;
+    }
+
+    100% {
+        opacity: 1;
+        top: 0;
+    }
+}
+
+.logo {
+    font-size: 30px;
+    color: #91916c;
+    font-family: 'Poppins';
+    font-weight: bolder;
+    margin-right: 490px;
+}
+
+.nav {
+    display: flex;
+    gap: 24px;
+    color: black;
+    align-items: center;
+}
+
+.nav a {
+    text-decoration: none;
+    font-size: 16px;
+    color: black;
+    font-family: 'Nunito Sans';
+}
+
+.nav a:hover {
+    color: grey;
+}
+
+/* ---------------------------------------------------------------- */
+.block-main {
+    display: flex;
+    justify-content: center;
+}
+
+.content--main {
+    display: grid;
+    grid-template-columns: 544px 1fr;
+    grid-template-rows: 322px 136px 385px;
+    grid-template-areas:
+        "ib qb"
+        "ib ab"
+        "ib mb";
+    gap: 20px;
+}
+
+.img--main {
+    grid-area: ib;
+    height: 100%;
+}
+
+.button-group {
+    gap: 16px;
+    align-items: center;
+    border-radius: 40px;
+
+}
+
+.email-input {
+    border-radius: 30px;
+    width: 50px;
+    font-size: 16px;
+}
+
+
+.main--title {
+    grid-area: qb;
+    margin-left: 150px;
+    font-size: 48px;
+    color: #E5A985;
+    font-family: 'Playfair Display';
+}
+
+.main--text {
+    grid-area: ab;
+    font-family: 'Nunito Sans';
+    font-size: 24px;
+    margin-left: 150px;
+}
+
+.form-row {
+    grid-area: mb;
+    margin-left: 150px;
+    font-family: 'Nunito Sans';
+}
+
+.form-row input {
+    text-indent: 2%;
+    width: 465px;
+    height: 58px;
+    font-size: 16px;
+    border-radius: 20px;
+    outline: none;
+}
+
+.form-row button {
+    width: 160px;
+    height: 58px;
+    background-color: #91916C;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+.form-row button:hover {
+    background-color: bisque;
+}
+
+/*--------------------------------------*/
+.product--text {
+    font-family: 'Nunito Sans';
+    font-size: 20px;
+    color: #333333;
+    font-weight: bold;
+}
+
+.product-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    background-color: #E1E1C2;
+    height: 1024px;
+}
+
+.img--product {
+    margin-bottom: 20px;
+    height: 432px;
+    gap: 40px
+}
+
+.product-title {
+    font-family: 'Nunito Sans';
+    font-size: 32px;
+    color: #91916C;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.product--title {
+    font-family: 'Playfair Display';
+    margin-top: 10px;
+    font-size: 48px;
+    color: #65653E;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+.product--wrapper svg {
+    height: 58px;
+    width: 58px;
+    transition: transform 0.9s;
+}
+
+.product--wrapper svg:hover {
+    transform: scale(1.1);
+}
+
+.product--wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+/*--------------------------------------*/
+.service {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    height: 1024px;
+
+}
+
+.service--title {
+    font-family: 'Nunito Sans';
+    font-weight: bold;
+    font-size: 32px;
+    color: #91916C;
+    margin-bottom: 20px;
+}
+
+.service--text {
+    font-family: 'Playfair Display';
+    font-size: 48px;
+    color: #E5A985;
+    margin-bottom: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.service-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.service--card1 {
+    width: 351px;
+    height: 485px;
+    background: #FAE3D8;
+    border-radius: 24px;
+    text-align: center;
+    color: #000000;
+    font-family: 'Nunito Sans';
+    transition: transform 0.9s;
+}
+
+.service--card1:hover {
+    transform: scale(1.1);
+}
+
+.img--servise1 {
+    width: 351px;
+    height: 359px;
+}
+
+.service--card2 {
+    width: 385px;
+    height: 535px;
+    background: #91916C;
+    border-radius: 24px;
+    color: #FFFFFF;
+    font-family: 'Nunito Sans';
+    transition: transform 0.9s;
+}
+
+.service--card2:hover {
+    transform: scale(1.1);
+}
+
+.img--servise2 {
+    width: 387px;
+    height: 394px;
+}
+
+.service--card3 {
+    width: 351px;
+    height: 485px;
+    background: #FAE3D8;
+    border-radius: 24px;
+    color: #000000;
+    font-family: 'Nunito Sans';
+    transition: transform 0.9s;
+}
+
+.service--card3:hover {
+    transform: scale(1.1);
+}
+
+.img--servise3 {
+    width: 351px;
+    height: 359px;
+}
+
+.service--card2 h3 {
+    color: #FAE3D8
+}
+
+.service--card1 h3,
+.service--card2 h3,
+.service--card3 h3 {
+    margin-top: 20px;
+}
+
+/*--------------------------------------*/
+.blog {
+    display: flex;
+    box-sizing: border-box;
+    background-color: #FFEFE7;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    height: 918px;
+}
+
+.blog-title {
+    color: #BD957E;
+    font-size: 32px;
+    font-family: 'Nunito Sans';
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.lin-blog {
+    color: #BD957E;
+}
+
+.blog-text {
+    color: #795744;
+    font-size: 48px;
+    font-family: 'Playfair Display';
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.blog-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+    width: 1440px;
+}
+
+.blog--card h3 {
+    margin-top: 20px;
+    text-align: left;
+    width: 200px;
+    font-size: 20px;
+    margin-left: 10px;
+    font-family: 'Nunito Sans';
+    color: #333333;
+}
+
+.img--card {
+    aspect-ratio: 1/1;
+    width: 160px;
+    height: 155px;
+}
+
+.blog--card {
+    display: flex;
+    flex-direction: row;
+    height: 60%;
+}
+
+/* ------------------------------------------------- */
+.contact--beginning {
+    height: 238px;
+    justify-content: center;
+    text-align: center;
+}
+
+.contact-title {
+    margin-top: 50px;
+    font-size: 32px;
+    color: #91916C;
+    font-family: 'Nunito Sans';
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.line-contact {
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.contact--card {
+    padding: 0;
+    display: grid;
+    grid-template-columns: 315px 315px 315px 315px;
+    grid-template-rows: 260px 320px 260px;
+    grid-template-areas:
+        "t t t t"
+        "i i f f"
+        "i i f f";
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    background-color: #91916C;
+    height: 833px;
+
+}
+
+.contact-text {
+    font-size: 48px;
+    color: #ffffff;
+    text-align: center;
+    grid-area: t;
+    font-family: 'Playfair Display';
+    font-weight: bold;
+}
+
+.img--contact {
+    height: 627px;
+    width: 418px;
+    grid-area: i;
+    justify-self: end;
+
+}
+
+.form--contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas:
+        "n l"
+        "e e"
+        "p p"
+        "b b";
+    gap: 15px;
+    width: 610px;
+    height: 320px;
+    grid-area: f;
+}
+
+.name {
+    grid-area: n;
+
+}
+
+.last-name {
+    grid-area: l;
+}
+
+.email {
+    grid-area: e;
+}
+
+.product {
+    grid-area: p;
+}
+
+.btn {
+    grid-area: b;
+}
+
+.contact--card input,
+.contact--card button {
+    height: 100%;
+    width: 100%;
+    font-family: 'Nunito Sans';
+    font-weight: bold;
+    color: #FFFFFF;
+
+}
+
+.contact--card input {
+    background-color: #bdbd9975;
+    border-radius: 30px;
+    text-indent: 2%;
+    outline: none;
+    border: none;
+}
+
+.contact--card input::placeholder {
+    color: #ffffff;
+
+}
+
+.contact--card button {
+    background-color: #E5A985;
+    border-radius: 30px;
+    outline: none;
+    border: none;
+}
+
+.contact--card button:hover {
+    background-color: #BD957E;
+}
+
+@media (max-width:1400px) {
+    .form--contact {
+        padding-right: 20px;
+    }
+}
+
+@media (max-width:1264px) {
+    .logo {
+        margin-right: 290px;
+    }
+
+    .content--main {
+        display: grid;
+        grid-template-columns: 544px 1fr;
+        grid-template-rows: 322px 136px 385px;
+    }
+
+    .main--title {
+        margin-left: 20px;
+        width: 100%;
+        height: 40px;
+        font-size: 45px;
+    }
+
+    .main--text {
+        margin-left: 20px;
+        font-size: 21px;
+    }
+    .form-row{
+        margin: 20px;
+    }
+    .form-row input {
+        width: 321px;
+        height: 51px;
+    }
+
+    .form-row button {
+        width: 140px;
+        height: 48px;
+    }
+
+    .service--title {
+        font-size: 30px;
+    }
+
+    .service--text {
+        font-size: 40px;
+    }
+
+    .service--card1 {
+        width: 280px;
+        height: 410px;
+        font-size: 16px;
+    }
+
+    .img--servise1 {
+        width: 280px;
+        height: 300px;
+    }
+
+    .service--card2 {
+        width: 314px;
+        height: 460px;
+        font-size: 15px;
+    }
+
+    .img--servise2 {
+        width: 316px;
+        height: 319px;
+    }
+
+    .service--card3 {
+        width: 280px;
+        height: 410px;
+        font-size: 14px;
+    }
+
+    .img--servise3 {
+        width: 280px;
+        height: 300px;
+    }
+
+    .blog-title {
+        font-size: 29px;
+    }
+
+    .blog-text {
+        font-size: 40px;
+    }
+
+    .img--card {
+        width: 140px;
+        height: 135px;
+    }
+
+    .blog--card h3 {
+        font-size: 16px;
+    }
+
+    .contact-title {
+        font-size: 30px;
+    }
+
+    .contact-text {
+        font-size: 40px;
+    }
+
+    .form--contact {
+        padding-right: 80px;
+        margin-bottom: 260px;
+    }
+
+    .img--contact {
+        margin-bottom: 110px;
+    }
+}
+
+@media (max-width:992px) {
+    .header{
+        height: 60px;
+    }
+    .logo {
+        font-size: 20px;
+        margin-right: 190px;
+    }
+
+    .block-main {
+        height: 750px;
+    }
+
+    .nav a {
+        font-size: 19px;
+    }
+
+    .main--title {
+        width: 100%;
+        height: 22px;
+        font-size: 38px;
+        margin-top: 20px;
+    }
+
+    .img--main {
+        width: 250px;
+        height: 750px;
+    }
+
+    .main--text {
+        font-size: 22px;
+    }
+
+    .form-row input {
+        width: 200px;
+        height: 38px;
+    }
+
+    .form-row button {
+        width: 100px;
+        height: 38px;
+    }
+
+    .content--main {
+        grid-template-columns: 480px 1fr;
+        grid-template-rows: 134px 138px 350px;
+        grid-template-areas:
+            "ib qb"
+            "ib ab"
+            "ib mb";
+        gap: 20px;
+    }
+
+    .product--text {
+        font-size: 17px;
+    }
+
+    .product--title {
+        font-size: 30px;
+    }
+
+    .product-title {
+        font-size: 24px;
+    }
+
+    .product-main {
+        height: 850px;
+    }
+
+    .img--product {
+        height: 343px;
+    }
+
+    .service {
+        height: 850px;
+    }
+
+    .service--title {
+        font-size: 30px;
+    }
+
+    .service--text {
+        font-size: 24px;
+    }
+
+    .service--card1 {
+        width: 230px;
+        height: 360px;
+        font-size: 16px;
+    }
+
+    .img--servise1 {
+        width: 230px;
+        height: 230px;
+    }
+
+    .service--card2 {
+        width: 264px;
+        height: 385px;
+        font-size: 15px;
+    }
+
+    .img--servise2 {
+        width: 266px;
+        height: 269px;
+    }
+
+    .service--card3 {
+        width: 230px;
+        height: 360px;
+        font-size: 14px;
+    }
+
+    .img--servise3 {
+        width: 230px;
+        height: 250px;
+    }
+
+    .blog-title {
+        margin-top: 40px;
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+    .lin-blog{
+        margin-bottom: 20px;
+    }
+    .blog-text {
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+
+    .blog-cards {
+        width: 100%;
+        height: 200px;
+        margin-bottom: 200px;
+    }
+
+    .blog--card {
+        height: 112px;
+        width: 390px;
+    }
+
+    .img--card {
+        width: 138px;
+        height: 125px;
+    }
+
+    .blog--card h3 {
+        font-size: 16px;
+    }
+
+    .blog {
+        height: 850px;
+        align-items: center;
+        justify-content: center;
+    }
+    .contact{
+        height: 750px;
+    }
+    .contact-title {
+        font-size: 20px;
+    }
+
+    .contact-text {
+        font-size: 30px;
+    }
+
+    .form--contact {
+        padding-right: 1000px;
+        margin-bottom: 460px;
+       
+    }
+
+    .img--contact {
+        margin-bottom: 310px;
+         height: 530px;
+        width: 330px;
+    }
+    .contact--card{
+        height: 689px;
+    }
+}
+@media (max-width:1357px){
+    .header{
+        height: 50px;
+    }
+    .form-row input {
+        width: 390px;
+        height: 38px;
+    }
+
+    .form-row button {
+        width: 140px;
+        height: 38px;
+    }
+    .form--contact {
+        padding-right: 200px;
+        margin-bottom: 200px;
+    }
+    .contact-title {
+        font-size: 32px;
+    }
+
+    .contact-text {
+        font-size: 48px;
+    }
+
+    .form--contact {
+        padding-right: 80px;
+        margin-bottom: 460px;
+       
+    }
+
+    .img--contact {
+        margin-bottom: 310px;
+         height: 530px;
+        width: 330px;
+    }
+    .contact--card{
+        height: 689px;
+    }
+}
+@media (max-width:1154px) {
+    .header{
+        height: 60px;
+    }
+    .logo {
+        font-size: 20px;
+        margin-right: 190px;
+    }
+
+    .block-main {
+        height: 750px;
+    }
+
+    .nav a {
+        font-size: 19px;
+    }
+
+    .main--title {
+        width: 100%;
+        height: 22px;
+        font-size: 38px;
+        margin-top: 20px;
+    }
+
+    .img--main {
+        width: 460px;
+        height: 750px;
+    }
+
+    .main--text {
+        font-size: 20px;
+    }
+
+    .form-row input {
+        width: 230px;
+        height: 38px;
+    }
+
+    .form-row button {
+        width: 100px;
+        height: 38px;
+    }
+
+    .content--main {
+        grid-template-columns: 460px 1fr;
+        grid-template-rows: 284px 138px 290px;
+        grid-template-areas:
+            "ib qb"
+            "ib ab"
+            "ib mb";
+        gap: 20px;
+    }
+
+    .product--text {
+        font-size: 17px;
+    }
+
+    .product--title {
+        font-size: 30px;
+    }
+
+    .product-title {
+        font-size: 24px;
+    }
+
+    .product-main {
+        height: 850px;
+    }
+
+    .img--product {
+        height: 343px;
+    }
+
+    .service {
+        height: 850px;
+    }
+
+    .service--title {
+        font-size: 30px;
+    }
+
+    .service--text {
+        font-size: 24px;
+    }
+
+    .service--card1 {
+        width: 230px;
+        height: 360px;
+        font-size: 16px;
+    }
+
+    .img--servise1 {
+        width: 230px;
+        height: 230px;
+    }
+
+    .service--card2 {
+        width: 264px;
+        height: 385px;
+        font-size: 15px;
+    }
+
+    .img--servise2 {
+        width: 266px;
+        height: 269px;
+    }
+
+    .service--card3 {
+        width: 230px;
+        height: 360px;
+        font-size: 14px;
+    }
+
+    .img--servise3 {
+        width: 230px;
+        height: 250px;
+    }
+
+    .blog-title {
+        margin-top: 40px;
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+    .lin-blog{
+        margin-bottom: 20px;
+    }
+    .blog-text {
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+
+    .blog-cards {
+        width: 100%;
+        height: 200px;
+        margin-bottom: 200px;
+    }
+
+    .blog--card {
+        height: 112px;
+        width: 390px;
+    }
+
+    .img--card {
+        width: 138px;
+        height: 125px;
+    }
+
+    .blog--card h3 {
+        font-size: 16px;
+    }
+
+    .blog {
+        height: 850px;
+        align-items: center;
+        justify-content: center;
+    }
+    .contact{
+        height: 750px;
+    }
+    .contact-title {
+        font-size: 20px;
+    }
+
+    .contact-text {
+        font-size: 30px;
+    }
+
+    .form--contact {
+        padding-right: 150px;
+        margin-bottom: 460px;
+       
+    }
+
+    .img--contact {
+        margin-bottom: 310px;
+         height: 530px;
+        width: 330px;
+    }
+    .contact--card{
+        height: 689px;
+    }
+}
